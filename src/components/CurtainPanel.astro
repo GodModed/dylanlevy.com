@@ -40,6 +40,7 @@ const { side, clouds, raindrops, lightningPath, branchPath } = Astro.props;
       color-mix(in srgb, var(--curtain-color), #1e293b 40%)
     );
     animation: open-curtain var(--duration) cubic-bezier(0.4, 0.25, 0.3, 1) both;
+    will-change: transform;
   }
 
   .left {

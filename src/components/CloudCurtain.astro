@@ -56,3 +56,13 @@ const raindrops = Array.from({ length: 45 }, () => ({
     }
   }
 </style>
+
+<script>
+  const container = document.querySelector(".cloud-curtain")!;
+  for (const curtain of container.children) {
+    curtain.addEventListener('animationend', (e) => {
+      if (e.target !== curtain) return;
+      curtain.remove();
+    })
+  }
+</script>
